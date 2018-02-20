@@ -1,1 +1,1 @@
-Hi i'm Slovakian student on SPSE Adlerka. I doing this project on my own, this is my first project on which i learn programming.
+<p style="color:#FFFFF0"> Hi i'm Slovakian student on SPSE Adlerka. I doing this project on my own, this is my first project on which i learn programming. </p>
